@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Horizon Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-box"><i class="fas fa-shapes"></i></div>
+                <span>SkyNet UI</span>
+            </div>
+
+            <nav class="menu">
+                <div class="menu-section">Asosiy</div>
+                <a href="#" class="nav-link active"><i class="fas fa-home"></i> Dashboard</a>
+                <a href="#" class="nav-link"><i class="fas fa-chart-line"></i> Analitika</a>
+                <a href="#" class="nav-link"><i class="fas fa-envelope"></i> Xabarlar <span
+                        class="badge red">5</span></a>
+
+                <div class="menu-section">Boshqaruv</div>
+                <a href="#" class="nav-link"><i class="fas fa-users"></i> Mijozlar</a>
+                <a href="#" class="nav-link"><i class="fas fa-box"></i> Maxsulotlar</a>
+                <a href="#" class="nav-link"><i class="fas fa-file-invoice-dollar"></i> Tranzaksiyalar</a>
+
+                <div class="menu-section">Tizim</div>
+                <a href="#" class="nav-link"><i class="fas fa-cog"></i> Sozlamalar</a>
+                <a href="#" class="nav-link"><i class="fas fa-shield-alt"></i> Xavfsizlik</a>
+            </nav>
+
+            <div class="storage-card">
+                <p>Xotira: 85% to'lgan</p>
+                <div class="progress-mini">
+                    <div class="fill" style="width: 85%"></div>
+                </div>
+                <button class="btn-upgrade">Joy sotib olish</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-nav">
+                <div class="search-wrapper">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Ma'lumotlarni qidirish...">
+                </div>
+
+                <div class="header-right">
+                    <div class="weather">
+                        <i class="fas fa-cloud-sun"></i> 24°C Toshkent
+                    </div>
+                    <div class="notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="pulse"></span>
+                    </div>
+                    <div class="user-profile">
+                        <div class="u-text">
+                            <h4>Ismingiz</h4>
+                            <p>Senior Full Stack Developer</p>
+                        </div>
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="avatar">
+                    </div>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="s-card pink">
+                    <div class="s-header"><span>Daromad</span><i class="fas fa-arrow-up"></i></div>
+                    <h3>$45,200</h3>
+                    <p>+24% o'tgan oyga nisbatan</p>
+                </div>
+                <div class="s-card blue">
+                    <div class="s-header"><span>Buyurtmalar</span><i class="fas fa-shopping-cart"></i></div>
+                    <h3>1,280 ta</h3>
+                    <p>+12% yangi mijozlar</p>
+                </div>
+                <div class="s-card green">
+                    <div class="s-header"><span>Aktivlik</span><i class="fas fa-users"></i></div>
+                    <h3>98%</h3>
+                    <p>Foydalanuvchilar onlayn</p>
+                </div>
+                <div class="s-card orange">
+                    <div class="s-header"><span>Loyiha holati</span><i class="fas fa-tasks"></i></div>
+                    <h3>14 ta</h3>
+                    <p>Bugungi aktiv vazifalar</p>
+                </div>
+            </section>
+
+            <section class="main-grid">
+                <div class="card info-card">
+                    <div class="card-title">
+                        <h3>Sotuvlar dinamikasi</h3>
+                        <div class="dots"><i class="fas fa-ellipsis-h"></i></div>
+                    </div>
+                    <div class="bar-chart">
+                        <div class="bar-item">
+                            <div class="bar-fill" style="height: 60%; background: #ff7eb3;"></div><span>Du</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-fill" style="height: 85%; background: #65d3ff;"></div><span>Se</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-fill" style="height: 45%; background: #22c55e;"></div><span>Ch</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-fill" style="height: 95%; background: #f59e0b;"></div><span>Pa</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-fill" style="height: 70%; background: #a855f7;"></div><span>Ju</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar-fill" style="height: 50%; background: #3b82f6;"></div><span>Sha</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card side-card">
+                    <h3>Jamoa a'zolari</h3>
+                    <div class="team-list">
+                        <div class="member">
+                            <img src="https://i.pravatar.cc/50?u=1">
+                            <div>
+                                <h4>Ali Valiyev</h4>
+                                <p>Designer</p>
+                            </div>
+                            <span class="status-dot online"></span>
+                        </div>
+                        <div class="member">
+                            <img src="https://i.pravatar.cc/50?u=2">
+                            <div>
+                                <h4>Sora Olimova</h4>
+                                <p>Marketing</p>
+                            </div>
+                            <span class="status-dot busy"></span>
+                        </div>
+                        <div class="member">
+                            <img src="https://i.pravatar.cc/50?u=3">
+                            <div>
+                                <h4>Bobur Saidov</h4>
+                                <p>Frontend</p>
+                            </div>
+                            <span class="status-dot offline"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card table-card">
+                <div class="card-title">
+                    <h3>Yaqindagi to'lovlar</h3>
+                    <button class="btn-filter"><i class="fas fa-filter"></i> Filtrlash</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Foydalanuvchi</th>
+                            <th>Xizmat</th>
+                            <th>Sana</th>
+                            <th>Narx</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="user-td"><img src="https://i.pravatar.cc/50?u=10"> Anvar K.</td>
+                            <td>Premium Plan</td>
+                            <td>20.04.2026</td>
+                            <td>$99.00</td>
+                            <td><span class="st st-done">Muvaffaqiyatli</span></td>
+                        </tr>
+                        <tr>
+                            <td class="user-td"><img src="https://i.pravatar.cc/50?u=11"> Malika S.</td>
+                            <td>SEO Optimization</td>
+                            <td>19.04.2026</td>
+                            <td>$250.00</td>
+                            <td><span class="st st-wait">Kutilmoqda</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
